@@ -1,20 +1,15 @@
 
-m="Three can keep a secret if two of them are dead"
+message = "Three can keep a secret if two of them are dead"
+translated = ""
+i = len(message) - 1
 
-translated="  "
-i = len(m)-1
-
-print("The length of our message is",i)
-
+print("The length of our message is", len(message))
 print("------------------------------")
 
-while i>=0:
-	translated=translated+m[i]
-	i=i-1
-	
-    
+while i >= 0:
+    translated = translated + message[i]
+    i = i - 1
 
 print("-------------------------")
 print(translated)
-
 
