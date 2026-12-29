@@ -1,3 +1,33 @@
-# Python_decrypt_encrypt_string
 
-A simple example of string encyption and decryption taken from  the book  "CRACKING CODES WITH PYTHON" by Al Sweigart
+---
+
+# reverse_cipher.py
+
+A Python program that encrypts a message with a reverse cipher, writing it backwards.
+
+### How It Works
+
+The index `i` starts at the last character, `len(message) - 1`. A `while` loop adds `message[i]` to `translated` and decreases `i` by 1 until it reaches the start, so the message is built in reverse order. Running the same program on the reversed text decrypts it.
+
+### Features
+
+- Reverse cipher encryption and decryption
+- String indexing with `message[i]`
+- Loop with `while`
+
+### How to Run
+
+```bash
+python reverse_cipher.py
+```
+
+### Example
+
+With `message = "Three can keep a secret if two of them are dead"`:
+
+```
+The length of our message is 47
+
+
+daed era meht fo owt fi terces a peek nac eerhT
+```
